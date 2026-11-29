@@ -1,0 +1,6 @@
+url: https://github.com/HZYqwq/dsh-rosemary-memory
+name: HZYqwq/dsh-rosemary-memory
+category: memory
+description:
+  en: "Cross-session memory for DeepSeek Harness: deterministic turn digest, explainable unit weights, adjustable thresholds, local JSONL store, zero runtime dependencies."
+  zh: "DeepSeek Harness 的跨会话记忆：确定性回合归纳、可解释的单元权重、可调阈值、本地 JSONL 存储、零运行时依赖。"
